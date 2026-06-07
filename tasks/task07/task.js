@@ -13,18 +13,8 @@
  */
 
 function flattenOnce(arr) {
-  const result = [];
-  for (let i = 0; i < arr.length; i += 1) {
-    const item = arr[i];
-    if (Array.isArray(item)) {
-      for (let j = 0; j < item.length; j += 1) {
-        result.push(item[j]);
-      }
-    } else {
-      result.push(item);
-    }
-  }
-  return result;
+  
+  // Ваш код здесь
 }
 
 module.exports = { flattenOnce };

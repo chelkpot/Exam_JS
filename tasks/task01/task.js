@@ -10,13 +10,8 @@
  */
 
 function filterEven(arr) {
-  const result = [];
-  for (let i = 0; i < arr.length; i += 1) {
-    if (arr[i] % 2 === 0) {
-      result.push(arr[i]);
-    }
-  }
-  return result;
+  
+  // Ваш код здесь
 }
 
 module.exports = { filterEven };

@@ -12,13 +12,8 @@
  */
 
 function countOccurrences(arr, value) {
-  let count = 0;
-  for (let i = 0; i < arr.length; i += 1) {
-    if (arr[i] === value) {
-      count += 1;
-    }
-  }
-  return count;
+  
+  // Ваш код здесь
 }
 
 module.exports = { countOccurrences };

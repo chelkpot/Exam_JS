@@ -13,13 +13,8 @@
  */
 
 function getUnique(arr) {
-  const result = [];
-  for (let i = 0; i < arr.length; i += 1) {
-    if (!result.includes(arr[i])) {
-      result.push(arr[i]);
-    }
-  }
-  return result;
+  
+  // Ваш код здесь
 }
 
 module.exports = { getUnique };

@@ -11,16 +11,8 @@
  */
 
 function rowSums(matrix) {
-  const sums = [];
-  for (let i = 0; i < matrix.length; i += 1) {
-    const row = matrix[i];
-    let sum = 0;
-    for (let j = 0; j < row.length; j += 1) {
-      sum += row[j];
-    }
-    sums.push(sum);
-  }
-  return sums;
+  
+  // Ваш код здесь
 }
 
 module.exports = { rowSums };
